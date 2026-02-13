@@ -1,0 +1,8 @@
+{
+  "monthsBack": 1,
+  "scrollDelay": 2000,
+  "maxScrollAttempts": 200,
+  "userDataDir": "./chrome-session",
+  "browserPath": null,
+  "headless": false
+}

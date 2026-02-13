@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-scraper",
+  "version": "1.0.0",
+  "description": "Scraper de WhatsApp Web para extracción de historial de conversaciones (migración a Woof)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js --months=1"
+  },
+  "keywords": ["whatsapp", "scraper", "puppeteer", "export"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}
